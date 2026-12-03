@@ -56,6 +56,15 @@ The **leader**: HBA's prey position, MPA's elite (top predator). Both steer ever
 - **D6 (13 Nov 2026, analysis stage; post hoc):** the pre-registered tables count significant benefits and harms, but many significant CEC2022 differences are smaller than 0.001 log10 units. After seeing the results a *practical-size threshold* of |median paired difference| >= 0.05 log10 (about 12% in error) was added as a second count (`make_tables.py`). It is labelled post hoc in the manuscript and does not replace the pre-registered counts, which are reported alongside it.
 
 
+## ADDENDUM A2 (diversity-logging follow-up; run after the main study and before A1)
+Added after seeing the main results; exploratory, not pre-registered. Code: `chan_div.py`, `run_div.py`, `analyze_div.py`. Results: `results/div/`, `results/analysis_div/summary.csv`.
+- **Question:** is the harm from exchange accompanied by loss of diversity or by duplicate individuals in the receiver?
+- **Design:** bidirectional exchange, K = 10, arms none, cand, state, full; 11 problems chosen after the main results (CEC2022 F1, F3-F7, F12, those with the clearest effects; FIR1, FIR3, FIR5, FIR8); 30 paired runs with the main-study budgets and seeds (`[20261113, problem id, run]`); 1,320 runs, run on the laptop.
+- **Logging:** the loop of `chan.run`, with diversity and duplicate counts of both populations recorded after every iteration (stored every 10th). Logging draws no random numbers. CEC2022 final values matched the main campaign exactly; FIR values (main runs from Kaggle) agreed to about 1e-12.
+- **Measures:** diversity = root-mean-square distance to the centroid, each dimension scaled by its range, divided by sqrt(D). Duplicates = N minus the number of distinct individuals after rounding to 1e-10 of the range. Each run is summarised by the mean over the second half of the stored log.
+- **Analysis:** Wilcoxon signed-rank against `none` per problem, Holm-corrected across the three arms within a problem; Spearman correlation across problem-arm cells between the change in diversity or duplicates and the change in log10 error (the cells are not independent).
+- **Result (summary):** diversity loss accompanied gains as well as harm and did not explain it (rho = 0.21, p = 0.24); candidate insertion produced many duplicates on some CEC2022 problems, but their number did not predict the harm.
+
 ## ADDENDUM A1 (2 Dec 2026, after the main study and the diversity follow-up): third receiver, SHADE + HBA
 Added after seeing the main results; exploratory, not pre-registered. Code: `chan_shade.py`, `run_shade.py`, `test_shade.py`, `analyze_shade.py`. Results: `results/shade/`, `results/analysis_shade/`, `Manuscript/sections/tab_shade.tex`, `Manuscript/figures/fig11_shade.pdf`.
 - **System:** HBA (as in `chan.py`) paired with SHADE (success-history memory H = 10, external archive, current-to-pbest/1, p in [2/N, 0.2]). N = 30 per component; every K = 10 iterations each sender transmits its best solution and the receiver replaces its worst individual; no evaluation is spent on exchange (2N + 2N*T evaluations in every arm).

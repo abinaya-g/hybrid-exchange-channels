@@ -3,8 +3,8 @@
 Code and per-run results for controlled experiments that switch two exchange channels on and off separately:
 inserting a candidate into the receiver, and updating the receiver's adaptive state.
 
-Design, analysis plan, deviations and the later SHADE addendum are in [`Experiments/PROTOCOL.md`](Experiments/PROTOCOL.md).
-The diversity-logging follow-up (`chan_div.py`, `run_div.py`, `analyze_div.py`) was exploratory and added after the main study.
+Design, analysis plan, deviations and the later addenda (SHADE receiver, diversity logging) are in [`Experiments/PROTOCOL.md`](Experiments/PROTOCOL.md).
+Both follow-ups were exploratory and added after the main study.
 
 ## Layout
 | Path | Content |
