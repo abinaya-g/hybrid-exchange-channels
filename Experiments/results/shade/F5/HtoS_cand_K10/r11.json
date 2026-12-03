@@ -1,0 +1,1 @@
+{"problem": "F5", "config": "HtoS_cand_K10", "run": 11, "best": 0.4543240185907962, "obj_best": 0.4543240185907962, "fe": 199980, "T": 3332, "stats": {"n_exch": 333, "better_H": 0, "better_S": 3, "recv_H": 0, "recv_S": 333}, "seconds": 17.307560682296753, "status": "ok"}

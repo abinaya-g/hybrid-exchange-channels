@@ -1,0 +1,1 @@
+{"problem": "FIR4", "config": "StoH_cand_K10", "run": 3, "best": 0.02059030173700259, "obj_best": 0.02059030173700259, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 226, "better_S": 0, "recv_H": 249, "recv_S": 0}, "seconds": 9.797698259353638, "status": "ok"}

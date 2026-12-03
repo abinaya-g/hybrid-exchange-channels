@@ -1,0 +1,1 @@
+{"problem": "FIR2", "config": "StoH_full_K10", "run": 10, "best": 0.022234203631443315, "obj_best": 0.022234203631443315, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 211, "better_S": 0, "recv_H": 249, "recv_S": 0}, "seconds": 7.012678384780884, "status": "ok"}

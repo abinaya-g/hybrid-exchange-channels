@@ -1,0 +1,1 @@
+{"problem": "FIR4", "config": "HtoS_cand_K10", "run": 16, "best": 0.017139982848082276, "obj_best": 0.017139982848082276, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 0, "better_S": 7, "recv_H": 0, "recv_S": 249}, "seconds": 8.529287576675415, "status": "ok"}

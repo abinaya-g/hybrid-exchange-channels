@@ -1,0 +1,1 @@
+{"problem": "F3", "config": "StoH_cand_K10", "run": 17, "best": 0.003781591885058333, "obj_best": 0.003781591885058333, "fe": 199980, "T": 3332, "stats": {"n_exch": 333, "better_H": 332, "better_S": 0, "recv_H": 333, "recv_S": 0}, "seconds": 21.041412591934204, "status": "ok"}

@@ -1,0 +1,1 @@
+{"problem": "FIR3", "config": "HtoS_state_K10", "run": 15, "best": 0.00458069997401803, "obj_best": 0.00458069997401803, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 0, "better_S": 25, "recv_H": 0, "recv_S": 249}, "seconds": 7.960624933242798, "status": "ok"}

@@ -1,0 +1,5 @@
+bench,direction,K,n_problems,median_interaction,n_significant_holm
+CEC2022,both,K2,12,0.0005387221082877591,4
+CEC2022,both,K50,12,5.341174117701186e-05,1
+FIR,both,K2,8,-0.19009154941335193,4
+FIR,both,K50,8,-0.031181057954232816,0

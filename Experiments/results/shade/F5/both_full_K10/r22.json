@@ -1,0 +1,1 @@
+{"problem": "F5", "config": "both_full_K10", "run": 22, "best": 2.540183688289517, "obj_best": 2.540183688289517, "fe": 199980, "T": 3332, "stats": {"n_exch": 333, "better_H": 69, "better_S": 1, "recv_H": 333, "recv_S": 333}, "seconds": 10.591629981994629, "status": "ok"}

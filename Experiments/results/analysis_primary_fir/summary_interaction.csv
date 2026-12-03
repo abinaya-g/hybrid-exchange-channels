@@ -1,0 +1,4 @@
+bench,direction,K,n_problems,median_interaction,n_significant_holm
+FIR,HtoM,K10,8,0.016335375963897336,1
+FIR,MtoH,K10,8,-0.016052776974416982,8
+FIR,both,K10,8,-0.10361903530397648,3

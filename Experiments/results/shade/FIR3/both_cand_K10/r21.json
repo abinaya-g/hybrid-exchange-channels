@@ -1,0 +1,1 @@
+{"problem": "FIR3", "config": "both_cand_K10", "run": 21, "best": 0.004562190748268131, "obj_best": 0.004562190748268131, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 242, "better_S": 7, "recv_H": 249, "recv_S": 249}, "seconds": 8.724231958389282, "status": "ok"}

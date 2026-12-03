@@ -1,0 +1,4 @@
+bench,direction,K,n_problems,median_interaction,n_significant_holm
+CEC2022,HtoM,K10,12,0.0,0
+CEC2022,MtoH,K10,12,-5.918043832764397e-12,3
+CEC2022,both,K10,12,-0.0009206293150981759,1

@@ -1,0 +1,1 @@
+{"problem": "FIR6", "config": "none", "run": 13, "best": 0.008978333601567794, "obj_best": 0.008978333601567794, "fe": 150000, "T": 2499, "stats": {"n_exch": 0, "better_H": 0, "better_S": 0, "recv_H": 0, "recv_S": 0}, "seconds": 14.33541488647461, "status": "ok"}

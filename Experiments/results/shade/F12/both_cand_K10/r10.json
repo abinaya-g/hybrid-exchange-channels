@@ -1,0 +1,1 @@
+{"problem": "F12", "config": "both_cand_K10", "run": 10, "best": 249.40286962003893, "obj_best": 249.40286962003893, "fe": 199980, "T": 3332, "stats": {"n_exch": 333, "better_H": 330, "better_S": 3, "recv_H": 333, "recv_S": 333}, "seconds": 12.304512023925781, "status": "ok"}

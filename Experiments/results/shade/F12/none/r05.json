@@ -1,0 +1,1 @@
+{"problem": "F12", "config": "none", "run": 5, "best": 243.0337158383686, "obj_best": 243.0337158383686, "fe": 199980, "T": 3332, "stats": {"n_exch": 0, "better_H": 0, "better_S": 0, "recv_H": 0, "recv_S": 0}, "seconds": 13.783335447311401, "status": "ok"}

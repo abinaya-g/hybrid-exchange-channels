@@ -1,0 +1,1 @@
+{"problem": "FIR8", "config": "StoH_state_K10", "run": 27, "best": 0.0028981446453782726, "obj_best": 0.0028981446453782726, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 241, "better_S": 0, "recv_H": 249, "recv_S": 0}, "seconds": 13.575015783309937, "status": "ok"}

@@ -1,0 +1,1 @@
+{"problem": "FIR7", "config": "both_state_K10", "run": 3, "best": 0.0012183822717316054, "obj_best": 0.0012183822717316054, "fe": 150000, "T": 2499, "stats": {"n_exch": 249, "better_H": 234, "better_S": 15, "recv_H": 249, "recv_S": 249}, "seconds": 10.22832727432251, "status": "ok"}

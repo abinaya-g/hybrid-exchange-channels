@@ -1,0 +1,1 @@
+{"problem": "F2", "config": "HtoS_state_K10", "run": 1, "best": 44.895469317466336, "obj_best": 44.895469317466336, "fe": 199980, "T": 3332, "stats": {"n_exch": 333, "better_H": 0, "better_S": 291, "recv_H": 0, "recv_S": 333}, "seconds": 18.443202018737793, "status": "ok"}
